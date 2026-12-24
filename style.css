@@ -1,0 +1,35 @@
+:root{--bg:#f3f5fb;--ink:#1b1f4b;--accent:#b4235a;--card:#fff;--line:#d5d9ec}
+body.dark{--bg:#12142e;--ink:#eceefe;--accent:#ff8fb8;--card:#1c1f45;--line:#343866}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,sans-serif}
+h1,h2,h3,.logo{font-family:"Bricolage Grotesque",sans-serif;line-height:1.15}
+a{color:var(--accent)}
+header{position:sticky;top:0;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:14px 6%;background:var(--bg);border-bottom:1px solid var(--line)}
+.logo{font-size:1.3rem;color:var(--ink);text-decoration:none}
+nav{display:flex;gap:20px;align-items:center}
+nav a{color:var(--ink);text-decoration:none}
+button{font:inherit;cursor:pointer;background:none;color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:6px 14px}
+#menu{display:none}
+section{max-width:820px;margin:auto;padding:64px 24px;scroll-margin-top:60px}
+h1{font-size:clamp(2.4rem,7vw,4.5rem);margin-bottom:20px}
+#typed{color:var(--accent);display:block;min-height:1.2em}
+h2{font-size:2rem;margin-bottom:18px}
+h3{margin:18px 0 6px}
+p{margin-bottom:12px}
+.btn{display:inline-block;background:var(--ink);color:var(--bg);padding:10px 20px;border-radius:6px;text-decoration:none;margin-top:8px}
+dt{font-weight:600;margin-top:12px}
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+.filters [aria-pressed=true]{background:var(--ink);color:var(--bg)}
+article{background:var(--card);border-left:4px solid var(--accent);padding:4px 20px 18px;margin-top:16px}
+article small,article a{display:block}
+article[hidden]{display:none}
+form{display:grid;gap:12px;max-width:460px}
+input,textarea{display:block;width:100%;font:inherit;padding:10px;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:6px}
+#gh,#li{margin-right:16px}
+@media(max-width:700px){
+  #menu{display:block}
+  nav{display:none;width:100%;flex-direction:column;align-items:flex-start}
+  nav.open{display:flex}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

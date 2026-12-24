@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monika S | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="#home">Monika S</a>
+  <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav">
+    <a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a>
+    <a href="#projects">Projects</a><a href="#contact">Contact</a>
+    <button id="theme">Dark mode</button>
+  </nav>
+</header>
+<main>
+<section id="home">
+  <h1>Hi, I’m Monika. I build <span id="typed">full-stack apps</span>.</h1>
+  <p>B.Tech IT student in Coimbatore, looking for a Software Engineering internship.</p>
+  <a class="btn" href="#projects">See my projects</a>
+</section>
+
+<section id="about">
+  <h2>About me</h2>
+  <p>I’m a second-year B.Tech IT student who builds full-stack applications with React, FastAPI and PostgreSQL, and solves problems in Python, Java and C. I have solved 200+ problems on LeetCode and 170 on CodeChef.</p>
+  <h3>Experience</h3>
+  <p><b>Web Development Intern</b>, InAmigos Foundation (Oct–Nov 2026)</p>
+  <p><b>Data Analytics Intern</b>, Thiranex (Jun–Jul 2026)</p>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <p><b>B.Tech, Information Technology</b> (2025–2029, expected)<br>VSB College of Engineering Technical Campus, Coimbatore</p>
+  <p><b>Class 12</b>, 524 marks<br>Veveaham Group of Schools, Dharapuram</p>
+</section>
+
+<section id="skills">
+  <h2>Technical skills</h2>
+  <dl>
+    <dt>Languages</dt><dd>Python, Java, C, JavaScript, SQL</dd>
+    <dt>Web and databases</dt><dd>React, Vite, Tailwind CSS, HTML, CSS, FastAPI, REST APIs, JWT, PostgreSQL, SQLAlchemy</dd>
+    <dt>CS and data</dt><dd>DSA, OOP, DBMS, Machine Learning, Data Analysis, Tableau, Excel, Google Analytics</dd>
+    <dt>Tools</dt><dd>Git, GitHub, Docker, VS Code, Postman, Pytest, Pygame, Faster-Whisper</dd>
+  </dl>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="filters">
+    <button data-filter="all" aria-pressed="true">All</button>
+    <button data-filter="web" aria-pressed="false">Web</button>
+    <button data-filter="python" aria-pressed="false">Python</button>
+    <button data-filter="java" aria-pressed="false">Java</button>
+  </div>
+  <article data-tags="web python">
+    <h3>PlacementPro AI</h3>
+    <p>Placement readiness platform that scores resumes, flags skill gaps and tracks preparation.</p>
+    <small>React, FastAPI, PostgreSQL, JWT, Pytest</small>
+    <a data-repo="PlacementPro-AI">View code</a>
+  </article>
+  <article data-tags="web python">
+    <h3>CodeRoom</h3>
+    <p>Real-time collaborative code editor with sandboxed multi-language execution.</p>
+    <small>React, Monaco, FastAPI, WebSockets, Docker</small>
+    <a data-repo="coderoom">View code</a>
+  </article>
+  <article data-tags="python">
+    <h3>Voice-controlled educational game</h3>
+    <p>Offline speech recognition, fuzzy command matching, XP levels and a 2-player mode.</p>
+    <small>Python, Pygame, Faster-Whisper</small>
+    <a data-repo="Voice_controlled_gaming_tools">View code</a>
+  </article>
+  <article data-tags="java">
+    <h3>Inventory and billing system</h3>
+    <p>Console billing where bills and stock updates commit together or roll back.</p>
+    <small>Java, JDBC, PostgreSQL, Maven</small>
+    <a data-repo="inventory-billing-system">View code</a>
+  </article>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p><a href="mailto:monikasubramani18@gmail.com">monikasubramani18@gmail.com</a></p>
+  <p><a id="gh">GitHub</a> <a id="li">LinkedIn</a></p>
+  <form id="form">
+    <label>Your name <input name="name" required></label>
+    <label>Message <textarea name="message" rows="4" required></textarea></label>
+    <button class="btn">Open email draft</button>
+  </form>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
